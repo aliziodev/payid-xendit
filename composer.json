@@ -1,0 +1,68 @@
+{
+  "name": "aliziodev/payid-xendit",
+  "description": "Xendit driver for PayID — Laravel Payment Orchestrator",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "laravel",
+    "payment",
+    "xendit",
+    "payid",
+    "indonesia"
+  ],
+  "authors": [
+    {
+      "name": "Alizio Dev",
+      "email": "hello@aliziodev.com"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "aliziodev/payid": "^0.1",
+    "xendit/xendit-php": "^7.0",
+    "illuminate/http": "^11.0|^12.0|^13.0",
+    "illuminate/support": "^11.0|^12.0|^13.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^9.0|^10.0|^11.0",
+    "pestphp/pest": "^3.0|^4.0",
+    "pestphp/pest-plugin-laravel": "^3.0|^4.0",
+    "laravel/pint": "^1.0",
+    "phpstan/phpstan": "^2.0",
+    "larastan/larastan": "^3.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Aliziodev\\PayIdXendit\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Aliziodev\\PayIdXendit\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Aliziodev\\PayIdXendit\\XenditServiceProvider"
+      ]
+    },
+    "release": {
+      "version": "0.1.0"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "scripts": {
+    "test": "vendor/bin/pest --configuration=phpunit.xml",
+    "lint": "vendor/bin/pint",
+    "lint-check": "vendor/bin/pint --test",
+    "analyse": "vendor/bin/phpstan analyse"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
